@@ -25,9 +25,10 @@ A 2.0 release of the library is planned. It contains lots of new features and a 
 
 Changes:
 
-* Expression template-based backend
+* Expression template-based backend. It is used only for functions that may 
+  benefit from micro-optimizations.
 * Support for vectors much longer than the native vector type. The only
-  limitation is that the length must be a power of 2. Widest available
+  limitation is that the length must be a power of 2. The widest available
   instructions are used for the particular vector type.
 * Vector initialization is simplified, for example: `int32<8> v = make_uint(2);`
 * API break: int128 and int256 types have been removed. On some architectures
