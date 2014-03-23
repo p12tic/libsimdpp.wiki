@@ -42,7 +42,7 @@ Changes:
   and now returns a vector with the same number of elements as the source
   vector.
 * API break: saturated add and sub are now called `sat_add` and `sat_sub`
-* More API breaks...
+* More API breaks... (grep for 'API break' in the commit logs)
 
 Planned changes:
 * Visual Studio support
