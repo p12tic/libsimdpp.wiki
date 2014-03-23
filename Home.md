@@ -34,7 +34,7 @@ Changes:
 * API break: int128 and int256 types have been removed. On some architectures
   such as AVX512 it's more efficient to have different physical representations 
   for vectors with different element widths. E.g. 8-bit integer elements would 
-  use 256-bit vectors and 32-bit vectors would use 512-bit vectors.
+  use 256-bit vectors and 32-bit integer elements would use 512-bit vectors.
 * API break: 'broadcast' family of functions have been renamed to 'splat'
 * API break: 'permute' family of functions has been renamed to 'permute2' and
  'permute4' depending on the number of template arguments taken.
