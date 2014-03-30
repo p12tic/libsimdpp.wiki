@@ -53,6 +53,9 @@ Implemented changes:
   categorization and promotion rules make second inheritance-based vector 
   categorization system impossible. In majority of cases basic_int##` can be 
   straightforwardly replaced with `uint##`.
+* API break: `{vector type}::make_const` have been removed to simplify the library. 
+  Use the new `make_int`, `make_uint` and `make_float` free functions that produce
+  a _construct expression_.
 * API break: 'broadcast' family of functions have been renamed to 'splat'
 * API break: 'permute' family of functions has been renamed to 'permute2' and
  'permute4' depending on the number of template arguments taken.
