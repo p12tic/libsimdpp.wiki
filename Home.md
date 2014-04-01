@@ -56,10 +56,10 @@ Implemented changes:
 * API break: `{vector type}::make_const` have been removed to simplify the library. 
   Use the new `make_int`, `make_uint` and `make_float` free functions that produce
   a _construct expression_.
-* API break: 'broadcast' family of functions have been renamed to 'splat'
-* API break: 'permute' family of functions has been renamed to 'permute2' and
- 'permute4' depending on the number of template arguments taken.
-* API break: value conversion functions such as to_float32x4 have been renamed
+* API break: `broadcast` family of functions have been renamed to `splat`
+* API break: `permute` family of functions has been renamed to `permute2` and
+ `permute4` depending on the number of template arguments taken.
+* API break: value conversion functions such as `to_float32x4` have been renamed
   and now returns a vector with the same number of elements as the source
   vector.
 * API break: saturated add and sub are now called `sat_add` and `sat_sub`
