@@ -30,6 +30,7 @@ Implemented changes:
 * Support for vectors much longer than the native vector type. The only
   limitation is that the length must be a power of 2. The widest available
   instructions are used for the particular vector type.
+* AVX-512F support
 * Vector initialization is simplified, for example: `int32<8> v = make_uint(2);` or
   `int* p = ...; v = load(p);`.
 * Curriously recurring template pattern is used to categorize vector
@@ -67,7 +68,6 @@ Implemented changes:
 
 Planned changes:
 * Visual Studio support
-* AVX512 support
 
 Planned future changes:
 * Support for small vectors, such as `int32<1>`. Rationale: Currently there's no way to specify that we indeed want to perform operation on small number of vector elements. A possible solution is to extract appropriate C++ scalars such as `int` from the vector types and use regular C++. The problem with that is that often the most efficient way to do this is to keep the data in the SIMD execution domain and simply perform some wider vector operation. This is quite difficult for the compiler to spot. Implementing small vectors would allow to select the most efficient implementation for the target architecture.
