@@ -1,6 +1,8 @@
-## Releases
+## Latest release
 
-The library is developed in C++11. A separate, C++03 branch is provided for compatibility with older compilers. Note that the master branch is unstable. If unsure, use one of the releases or at least the latest beta.
+The library is developed in C++11. Separate branch that uses C++03 and releases based on it are provided for compatibility with older compilers.
+
+For older releases please check out [this page](https://github.com/p12tic/libsimdpp/tags)
 
 ### 2.0 release candidate
 
@@ -36,22 +38,6 @@ Newer versions of the aforementioned compilers will generally work with either
 C++11 or C++98 version of the library. Older versions of these compilers will
 generally work with the C++98 version of the library.
 
-### 1.0 
-
-[C++11 version](https://github.com/p12tic/libsimdpp/releases/tag/v1.0) 
-
-[C++03-compatible version](https://github.com/p12tic/libsimdpp/releases/tag/cxx98-v1.0)
-
-Supported instruction sets: SSE2, SSE3, SSSE3, SSE4.1, AVX, AVX2, FMA3, FMA4, XOP and NEON
-
-Supported compilers: 
- - C++11 version:
-   - GCC: 4.8.1, 4.7.3
-   - Clang: 3.3, 3.4
-
- - C++98 version
-   - GCC: 4.8.1, 4.7.3
-   - Clang: 3.3, 3.4
 
 ## Roadmap
 
