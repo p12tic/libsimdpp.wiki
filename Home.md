@@ -4,11 +4,11 @@ The library is developed in C++11. Separate branch that uses C++03 and releases 
 
 For older releases please check out [this page](https://github.com/p12tic/libsimdpp/tags)
 
-### 2.0 release candidate
+### 2.0 release candidate 2
 
-[C++11 version](https://github.com/p12tic/libsimdpp/releases/tag/v2.0-rc1) 
+[C++11 version](https://github.com/p12tic/libsimdpp/releases/tag/v2.0-rc2) 
 
-[C++03-compatible version](https://github.com/p12tic/libsimdpp/releases/tag/cxx98-v2.0-rc1)
+[C++03-compatible version](https://github.com/p12tic/libsimdpp/releases/tag/cxx98-v2.0-rc2)
 
 The library supports the following architectures and instruction sets:
 
