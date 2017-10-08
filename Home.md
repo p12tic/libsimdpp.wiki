@@ -40,3 +40,7 @@ generally work with the C++98 version of the library.
 
 Planned future changes:
 * Support for small vectors, such as `int32<1>`. Rationale: Currently there's no way to specify that we indeed want to perform operation on small number of vector elements. A possible solution is to extract appropriate C++ scalars such as `int` from the vector types and use regular C++. The problem with that is that often the most efficient way to do this is to keep the data in the SIMD execution domain and simply perform some wider vector operation. This is quite difficult for the compiler to spot. Implementing small vectors would allow to select the most efficient implementation for the target architecture.
+
+## Open source projects using libsimdpp
+
+- The [Hail project](https://github.com/hail-is/hail)
