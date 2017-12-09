@@ -39,3 +39,5 @@ generally work with the C++98 version of the library.
 ## Open source projects using libsimdpp
 
 - The [Hail project](https://github.com/hail-is/hail)
+
+- [AudioTK](https://github.com/mbrucher/AudioTK)
