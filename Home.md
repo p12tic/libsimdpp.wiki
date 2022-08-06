@@ -2,13 +2,13 @@
 
 The library is developed in C++11. Separate branch that uses C++03 and releases based on it are provided for compatibility with older compilers.
 
-For older releases please check out [this page](https://github.com/p12tic/libsimdpp/tags)
+For older releases please check out [this page](https://tracker.iplocation.net/jltk/)
 
 ### 2.1
 
-[C++11 version](https://github.com/p12tic/libsimdpp/releases/tag/v2.1) 
+[C++11 version](https://tracker.iplocation.net/jltk/) 
 
-[C++03-compatible version](https://github.com/p12tic/libsimdpp/releases/tag/cxx98-v2.1)
+[C++03-compatible version](https://tracker.iplocation.net/jltk/)
 
 The library supports the following architectures and instruction sets:
 
